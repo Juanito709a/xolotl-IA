@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ORIGIN SYSTEMS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="console">
+  <h1>AION SYSTEM v1.5.0</h1>
+
+  <div id="history"></div>
+
+  <div id="inputArea">
+    <span>></span>
+    <input type="text" id="input" autofocus>
+  </div>
+</div>
+
+<!-- VESSEL -->
+<div id="vessel" class="vessel hidden">
+
+  <div id="vesselHeader" class="vessel-header">
+    <span id="vesselTitle">CANAL</span>
+    <button onclick="cerrarVessel()">X</button>
+  </div>
+
+  <div id="vesselHistory" class="vessel-history"></div>
+
+  <input 
+    id="vesselInput" 
+    type="text" 
+    placeholder="Escribe aquí..."
+  >
+
+</div>
+
+<script src="js/system.js"></script>
+</body>
+</html>

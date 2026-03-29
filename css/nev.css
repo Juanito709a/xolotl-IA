@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  background: black;
+  color: #00ffc3;
+  font-family: monospace;
+  overflow: hidden;
+}
+
+#container {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+#canvas {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  border: 1px solid #003322;
+  overflow: hidden;
+}
+
+#inputArea {
+  margin-top: 20px;
+}
+
+input {
+  background: black;
+  border: 1px solid #00ffc3;
+  color: #00ffc3;
+  padding: 10px;
+  width: 300px;
+  outline: none;
+}
+
+/* elementos generados */
+.element {
+  position: absolute;
+  font-size: 14px;
+  opacity: 0.8;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 0.8; }
+}
+
+#canvas {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  border: 1px solid #003322;
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+/* partículas */
+.element {
+  position: absolute;
+  font-size: 14px;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-40px); }
+}
+
+.small-note {
+  margin-top: 40px;
+  font-size: 12px;
+  opacity: 0.5;
+}
